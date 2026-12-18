@@ -29,3 +29,6 @@ Look: Syne + DM Sans, charcoal / ember orange / smoke / teal.
 - Confirm everything marked Confirm / Demo / Prices to add on the page.
 - Swap Google Maps customer photos (or illustrations) for the business's own.
 - Wire any form to a real endpoint and add its host to `connect-src` / `form-action`.
+
+## Photos
+Real photos pulled from the Google Maps listing (customer/owner uploads) on 2026-12-18. Swap for the owner's own shots once they send them.
